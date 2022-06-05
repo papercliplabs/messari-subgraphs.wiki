@@ -1,1 +1,0 @@
-[sidebar page test](https://github.com/papercliplabs/messari-subgraphs/wiki/Page-test)

@@ -2,7 +2,7 @@
 💡 The Schema Map defines the datasources, and their relation, and what creates and update entities.
 
 </aside>
-
+<b>
 ---
 
 **Event** (not entity, but gets extended):

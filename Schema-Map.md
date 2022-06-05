@@ -5,9 +5,6 @@
 
 ---
 
-[Custom foo description](#foo)
-
-
 **Event** (not entity, but gets extended):
 
 - Show data
@@ -72,6 +69,7 @@
     - amountUSD:
         - On creation: amount * market.inputTokenPriceUSD
     
+---
 
 **Borrow** (immutable), extends Event: Loan.sol→Drawdown (actual borrow “drawdown funds”)
 
@@ -90,6 +88,7 @@
     - amountUSD:
         - On creation: amount * market.inputTokenPriceUSD
     
+---
 
 **Repay** (immutable), extends Event: Loan.sol→PaymentMade
 
@@ -114,6 +113,7 @@
     - _late:
         - On creation: PaymentMade.latePayment
         
+---
 
 **Liquidate** (immutable), extends Event: Loan.sol→Liquidation
 
@@ -140,6 +140,7 @@
     - _amountReturnedToBorrower: in pool liquidity tokens
         - On creation: Liquidation.liquidationExcess
     
+---
 
 **_Stake** (immutable), extends Event: StakeLocker.sol→Stake (MplRewards.sol→Staked)
 
@@ -158,6 +159,7 @@
     - amountUSD
         - On creation: amount * stakeLocker.stakeTokenPriceUSD
     
+---
 
 **_Unstake** (immutable), extends Event: StakeLocker.sol→Unstake (MplRewards.sol→Withdrawn)
 
@@ -176,6 +178,7 @@
     - amountUSD
         - On creation: amount * stakeLocker.stakeTokenPriceUSD
     
+---
 
 **_PoolFactory**: MapleGlobals.sol→setValidPoolFactory (call handler)
 
@@ -188,6 +191,7 @@
         - On creation: call.block.block_number
     - markets: derivedFrom(field: _poolFactoryAddress)
     
+---
 
 **Market**: PoolFactory.sol→PoolCreated
 
@@ -389,6 +393,8 @@
                         - rewardTokenEmissionsUSD[i] = tokenEmission
         - _loans:  derivedFrom(field: market)
 
+---
+
 **_StakeLocker**: PoolFactory.sol→PoolCreated
 
 - Show data
@@ -439,6 +445,8 @@
         - Update:
             - anytime stakeLocker is updated: event.block.number
 
+---
+
 _**Loan:** Pool.sol→LoanFunded
 
 - Show data
@@ -478,6 +486,8 @@ _**Loan:** Pool.sol→LoanFunded
         - On creation: 0
         - Update:
             - Loan.sol→Liquidation: defaultSuffered + Liquidation.defaultSuffered
+
+---
 
 **_MplReward**: MapleRewardsFactory.sol→MapleRewardsCreated
 
@@ -519,6 +529,8 @@ _**Loan:** Pool.sol→LoanFunded
         - On creation: 0
         - Update:
             - anytime market or _MplRewards updates: TODO: get price from an oracle, MapleGlobals.getLatestPrice(rewardToken doesn’t necessarily work)
+
+---
 
 **LendingProtocol:** 
 

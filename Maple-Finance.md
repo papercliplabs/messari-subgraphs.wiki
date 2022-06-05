@@ -1,3 +1,5 @@
 # Understanding
 
-# Maps
+# Diagrams
+
+# Schema Map

@@ -1,5 +1,5 @@
 <aside>
-💡 The Schema Map defines the datasources, and their relation, and what creates and update entities.
+💡 The Schema Map defines the datasources, and their relation, and what creates and updates entities.
 
 </aside>
 <br />

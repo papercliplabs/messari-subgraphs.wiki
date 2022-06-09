@@ -17,7 +17,7 @@ There is also the "Governor" which is present on the protocol map, but this acco
 
 # Liquidity Providers / Stakers
 
-![Maple-Finance-staker-supplier](https://github.com/papercliplabs/messari-subgraphs/wiki/Maple-Finance-staker-supplier.png) 
+![Maple-Finance-staker-supplier](https://github.com/papercliplabs/messari-subgraphs/wiki/Maple-Finance-staker-provider.png) 
 
 
 ### Liquidity Provider
